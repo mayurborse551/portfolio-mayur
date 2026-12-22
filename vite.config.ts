@@ -11,7 +11,7 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
   vite: {
-    base: "/mayur-borse-digital-canvas/",
+    base: "/portfolio-mayur/",
   },
   nitro: false,
   tanstackStart: {
