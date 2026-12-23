@@ -3,7 +3,6 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { projects, type Project } from "@/data/projects";
 import { cn } from "@/lib/utils";
 
-import { ProjectVisual } from "./ProjectVisual";
 import { Reveal } from "./Reveal";
 import { Section, SectionHeading } from "./Section";
 import { SmartLink } from "./SmartLink";
@@ -12,30 +11,10 @@ import { Tag } from "./Tag";
 const linkClass =
   "group/link inline-flex items-center gap-1.5 text-sm font-medium text-foreground transition-colors duration-200 hover:text-teal";
 
-function ProjectCard({ project, index }: { project: Project; index: number }) {
+function ProjectCard({ project }: { project: Project }) {
   const { featured } = project;
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-card shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-brand-soft hover:shadow-lift">
-      <div
-        className={cn(
-          "relative overflow-hidden border-b border-border bg-surface",
-          featured ? "aspect-[16/10]" : "aspect-[16/9]",
-        )}
-      >
-        <div className="size-full transition-transform duration-700 ease-out group-hover:scale-[1.04]">
-          {project.image ? (
-            <img
-              src={project.image}
-              alt={`${project.title} preview`}
-              loading="lazy"
-              className="size-full object-cover"
-            />
-          ) : (
-            <ProjectVisual index={index} />
-          )}
-        </div>
-      </div>
-
       <div className={cn("flex flex-1 flex-col", featured ? "p-7 sm:p-8" : "p-6")}>
         <p className="eyebrow mb-3 text-muted-foreground">
           {project.category} · {project.projectType}
@@ -115,7 +94,7 @@ export function Projects() {
             )}
           >
             <Reveal delay={(index % 3) * 90} className="h-full">
-              <ProjectCard project={project} index={index} />
+              <ProjectCard project={project} />
             </Reveal>
           </li>
         ))}

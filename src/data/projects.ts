@@ -9,8 +9,6 @@ export type Project = {
   /** Leave empty ("") until the real link exists. */
   githubUrl: string;
   liveUrl: string;
-  /** Optional thumbnail URL. Without one, an abstract placeholder is drawn. */
-  image: string;
   /** Featured projects get the large cards at the top of the gallery. */
   featured: boolean;
 };
@@ -33,7 +31,6 @@ export const projects: readonly Project[] = [
     ],
     githubUrl: "",
     liveUrl: "",
-    image: "",
     featured: true,
   },
   {
@@ -53,7 +50,6 @@ export const projects: readonly Project[] = [
     ],
     githubUrl: "",
     liveUrl: "",
-    image: "",
     featured: true,
   },
   {
@@ -84,7 +80,6 @@ export const projects: readonly Project[] = [
     ],
     githubUrl: "",
     liveUrl: "",
-    image: "",
     featured: false,
   },
 ];
