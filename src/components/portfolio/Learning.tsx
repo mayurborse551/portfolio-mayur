@@ -11,9 +11,9 @@ export function Learning() {
       <SectionHeading
         id="learning"
         index="06"
-        label="Learning"
-        title="Continuous learning."
-        description="Learning programmes and areas of ongoing development."
+        label="Completed Learning"
+        title="Completed learning programmes."
+        description="Completed programmes in artificial intelligence and generative AI."
       />
 
       <ul className="mt-10 grid gap-5 sm:grid-cols-2">
@@ -29,9 +29,6 @@ export function Learning() {
                   <h3 className="mt-2 font-display text-lg font-medium tracking-tight">
                     {item.title}
                   </h3>
-                  {item.organisation && (
-                    <p className="mt-2 text-sm text-muted-foreground">{item.organisation}</p>
-                  )}
                 </div>
               </article>
             </Reveal>

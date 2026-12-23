@@ -34,7 +34,7 @@ export const certifications: readonly Certification[] = [
     organisation: "Amazon Web Services (AWS)",
     issued: "",
     credentialId: "",
-    status: "Credential",
+    status: "Course",
     url: "",
   },
 ];

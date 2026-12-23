@@ -20,7 +20,8 @@ export default defineConfig({
     server: { entry: "server" },
     prerender: {
       enabled: true,
-      crawlLinks: true,
+      // Avoid treating linked static downloads as pages during prerendering.
+      crawlLinks: false,
     },
     pages: [{ path: "/", prerender: { enabled: true } }],
   },

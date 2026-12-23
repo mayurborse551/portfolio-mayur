@@ -4,18 +4,18 @@ export const profile = {
   initials: "MB",
   role: "Full Stack Developer | Cloud & AI Enthusiast",
   intro:
-    "I am a passionate developer interested in building practical, scalable and user-focused digital solutions. I enjoy working across frontend and backend technologies, exploring cloud computing, and continuously learning modern development practices.",
+    "I am a developing full-stack developer building experience across frontend interfaces and backend APIs. Through projects, I have explored AI/ML workflows and strengthened my understanding of AWS and cloud computing. I enjoy solving practical problems and creating useful applications with room to grow.",
   status: "",
   email: "bmayur551@gmail.com",
   socials: {
-    github: "",
+    github: "https://github.com/mayurborse551",
     linkedin: "https://www.linkedin.com/in/mayur-borse-/",
   },
   about: {
-    heading: "Building with curiosity and purpose.",
+    heading: "Building useful applications, one project at a time.",
     paragraphs: [
-      "I am interested in full-stack development and understand how frontend experiences connect with backend systems and APIs. I enjoy working across the stack, from responsive interfaces to the logic that supports them.",
-      "I am also exploring AWS and cloud computing while developing a strong approach to problem-solving and continuous learning. I focus on writing clean, maintainable code and building meaningful applications that address real-world needs.",
+      "I am building my full-stack skills through work on web interfaces and application logic. My project experience includes interface design, API-connected workflows and introductory AI/ML use cases.",
+      "I am continuing to learn AWS and cloud-computing fundamentals. I focus on practical problem-solving, maintainable implementation and applications designed around real user needs.",
     ],
     highlights: [
       {
@@ -28,13 +28,13 @@ export const profile = {
         id: "interests",
         label: "Interests",
         title: "Full-Stack Development",
-        text: "Frontend, backend, cloud computing and AI-focused development.",
+        text: "Frontend and backend development, with project exposure to AI/ML and cloud computing.",
       },
       {
         id: "goals",
         label: "Professional goals",
         title: "Practical, Meaningful Growth",
-        text: "Build useful applications and improve through consistent, hands-on learning.",
+        text: "Build practical applications and grow through hands-on learning.",
       },
     ],
   },

@@ -1,5 +1,5 @@
 export type SkillCategoryId =
-  "languages" | "frontend" | "backend" | "databases" | "tools" | "design";
+  "programming" | "frontend" | "backend" | "databases" | "ai" | "cloud" | "tools";
 
 export type SkillCategory = {
   id: SkillCategoryId;
@@ -8,8 +8,35 @@ export type SkillCategory = {
 };
 
 export const skillCategories: readonly SkillCategory[] = [
-  { id: "frontend", title: "Frontend Development", skills: ["HTML", "CSS", "JavaScript", "React.js"] },
-  { id: "languages", title: "Programming", skills: ["Java", "Python"] },
-  { id: "backend", title: "Backend Development", skills: ["Node.js", "REST APIs"] },
-  { id: "tools", title: "Cloud & Tools", skills: ["AWS Cloud", "Git", "GitHub", "VS Code"] },
+  {
+    id: "programming",
+    title: "Programming Languages",
+    skills: ["Java", "Python", "JavaScript", "TypeScript"],
+  },
+  {
+    id: "frontend",
+    title: "Frontend Development",
+    skills: ["HTML5", "CSS3", "React.js", "Tailwind CSS", "Responsive Web Design"],
+  },
+  {
+    id: "backend",
+    title: "Backend & APIs",
+    skills: ["Node.js", "Express.js", "FastAPI", "REST APIs"],
+  },
+  { id: "databases", title: "Databases", skills: ["MongoDB"] },
+  {
+    id: "ai",
+    title: "AI & Machine Learning",
+    skills: ["NLP", "Text Classification", "Image Classification", "TF-IDF", "Linear SVM", "CLIP"],
+  },
+  {
+    id: "cloud",
+    title: "Cloud Computing",
+    skills: ["AWS Cloud", "Cloud Computing Fundamentals"],
+  },
+  {
+    id: "tools",
+    title: "Developer Tools",
+    skills: ["Git", "GitHub", "Visual Studio Code", "Vite"],
+  },
 ];

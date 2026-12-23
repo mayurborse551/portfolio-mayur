@@ -1,8 +1,9 @@
 import {
+  BrainCircuit,
+  Cloud,
   Code2,
   Database,
   PanelsTopLeft,
-  PenTool,
   Server,
   Wrench,
   type LucideIcon,
@@ -15,12 +16,13 @@ import { Section, SectionHeading } from "./Section";
 import { Tag } from "./Tag";
 
 const icons: Record<SkillCategoryId, LucideIcon> = {
-  languages: Code2,
+  programming: Code2,
   frontend: PanelsTopLeft,
   backend: Server,
   databases: Database,
+  ai: BrainCircuit,
+  cloud: Cloud,
   tools: Wrench,
-  design: PenTool,
 };
 
 export function Skills() {

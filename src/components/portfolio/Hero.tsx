@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Download } from "lucide-react";
 
 import { profile } from "@/data/profile";
 
@@ -63,6 +63,14 @@ export function Hero() {
                   className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   aria-hidden="true"
                 />
+              </a>
+              <a
+                href={`${import.meta.env.BASE_URL}Mayurkumar_Borse_Resume.pdf`}
+                download="Mayurkumar_Borse_Resume.pdf"
+                className="group inline-flex h-12 items-center gap-2 rounded-full border border-border bg-card px-6 text-sm font-medium text-foreground transition-all duration-200 hover:-translate-y-0.5 hover:border-teal/60 hover:text-teal active:translate-y-0"
+              >
+                Download Resume
+                <Download className="size-4" aria-hidden="true" />
               </a>
             </div>
             <div className="mt-10 flex items-center gap-4">

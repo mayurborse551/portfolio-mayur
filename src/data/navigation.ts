@@ -7,7 +7,7 @@ export const navItems: readonly NavItem[] = [
   { id: "projects", label: "Projects" },
   { id: "skills", label: "Skills" },
   { id: "certifications", label: "Certifications" },
-  { id: "learning", label: "Learning" },
+  { id: "learning", label: "Courses" },
   { id: "leadership", label: "Activities" },
   { id: "contact", label: "Contact" },
 ];
